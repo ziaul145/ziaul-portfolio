@@ -8,7 +8,7 @@ export const siteConfig = {
   location: "Nepal",
   timezone: "UTC+5:45",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://devziaul.vercel.app",
-  cvUrl: "/cv/Ziaul-Ansari-CV.pdf",
+  cvUrl: "/cv/MD-Ziaul-Resume.pdf",
   description:
     "DevZiaul — MD Ziaul Ansari is a Frontend Developer from Nepal building fast, responsive and accessible websites and web apps with HTML, CSS, JavaScript, React and modern tooling.",
 } as const;

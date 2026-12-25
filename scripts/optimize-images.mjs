@@ -19,19 +19,21 @@ const out = (...parts) => {
 };
 
 const jobs = [
-  // About-section portrait — the soft teal backdrop is kept as captured.
+  // About-section portrait — generated from the updated source portrait.
   {
     input: src("portraits", "ziaul-main.png"),
     output: out("ziaul-portrait.webp"),
-    transform: (img) => img.resize({ width: 707 }).webp({ quality: 84, effort: 6 }),
+    transform: (img) => img.resize({ width: 920 }).webp({ quality: 84, effort: 6 }),
   },
   // Small square avatar used inside the hero intro card.
+  // Tighter crop keeps the face clearly framed at 46×46 CSS px.
   {
-    input: src("portraits", "ziaul-blue.png"),
+    input: src("portraits", "ziaul-main.png"),
     output: out("ziaul-avatar.webp"),
     transform: (img) =>
       img
-        .resize({ width: 200, height: 200, fit: "cover", position: "top" })
+        .extract({ left: 110, top: 80, width: 820, height: 820 })
+        .resize({ width: 200, height: 200, fit: "cover" })
         .webp({ quality: 84, effort: 6 }),
   },
   // Featured showcase — fresh capture of the live Nepal Unique Collection store.

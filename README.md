@@ -172,13 +172,13 @@ Raw files are archived in `assets/source/` (portraits, live site captures, legac
 | Output | Source | Notes |
 | --- | --- | --- |
 | `ziaul-portrait.webp` | `portraits/ziaul-main.png` | About visual |
-| `ziaul-avatar.webp` | `portraits/ziaul-blue.png` | Hero intro card avatar |
+| `ziaul-avatar.webp` | `portraits/ziaul-main.png` | Hero intro card avatar |
 | `projects/nepal-desktop.webp` | `captures/nepal-unique-collection-desktop.png` | Hero showcase + project cover |
 | `projects/nepal-mobile.webp` | `captures/nepal-unique-collection-mobile.png` | Phone mock-up crop |
 | `projects/careye-desktop.webp` | `captures/careye-optical-desktop.png` | Project cover |
 | `projects/weather.webp` | `projects/weather.jpg` | Project cover |
 
-Only the generated WebP files ship in `public/images/`. `public/cv/Ziaul-Ansari-CV.pdf` is a copy of the source CV.
+Only the generated WebP files ship in `public/images/`. `public/cv/MD-Ziaul-Resume.pdf` is a copy of the source CV.
 All images render through plain `<img>` with explicit dimensions (the ESLint `@next/next/no-img-element` rule is disabled for that reason), since the files are already resized and compressed.
 
 The social card `public/og.png` (1200×630) is a capture of the hero at 1200×630.

@@ -18,9 +18,9 @@ export function About() {
               <div className="about-media">
                 <img
                   src="/images/ziaul-portrait.webp"
-                  alt="MD Ziaul Ansari, Frontend Developer, photographed against a muted teal backdrop."
-                  width={707}
-                  height={794}
+                  alt="MD Ziaul Ansari, Frontend Developer, wearing a light blue blazer against a neutral gray backdrop."
+                  width={920}
+                  height={1025}
                   loading="lazy"
                   decoding="async"
                   sizes="(max-width: 960px) 420px, 460px"
